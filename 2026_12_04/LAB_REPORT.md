@@ -171,6 +171,7 @@ examples 三項副本編譯實驗也已實測：直接 new Parcel → 抽象類�
 
 - [x] Codex 本機完成正式版重新編譯與工具測試。
 - [x] 專案 .gitignore 排除編譯產物、IDE 暫存、experiments、ai-check。
+- [x] Codex 已推送程式提交 f26cd93，並從 GitHub 全新 clone 後重跑完整驗證，37/37、15/15 通過。
 - [ ] 學生親自核對程式與個人學習紀錄；依 PERSONAL_REVIEW 補本人過程。
 - Git 提交、推送與新 clone 驗證狀態：見 [GIT_VERIFICATION.md](GIT_VERIFICATION.md)。
 
