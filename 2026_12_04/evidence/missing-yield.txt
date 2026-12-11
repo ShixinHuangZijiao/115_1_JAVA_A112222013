@@ -1,6 +1,6 @@
 預測（Codex）：編譯失敗，含 does not override abstract method exploreYield()
 exit=1
-C:\Users\qkall\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{844ae6db-bf56-4958-ae90-7e7d175a0e87}\Temp\java-week09-w3hz8vh_\missing-yield\StandardRover.java:4: error: StandardRover is not abstract and does not override abstract method exploreYield() in Rover
+C:\Users\qkall\AppData\Local\Temp\java-week09-l1ffqtt3\missing-yield\StandardRover.java:4: error: StandardRover is not abstract and does not override abstract method exploreYield() in Rover
 public class StandardRover extends Rover {
        ^
 1 error

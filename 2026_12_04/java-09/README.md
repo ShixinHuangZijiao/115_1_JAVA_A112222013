@@ -69,6 +69,14 @@ python -X utf8 checks/verify.py
 
 驗證器會重新編譯，跑 37 項回歸斷言、老師 15 項檢查、三組範例、預期編譯錯誤、教師模擬 AI 前後及漏算／寫死反例。錯誤副本只在系統暫存目錄，證據寫到 ../evidence。
 
+本人自選 9 份樣本盒的隔離驗證（正式 src 不變）：
+
+```powershell
+python -X utf8 checks/personal_case.py
+```
+
+正確版預期印 9；固定回傳 4 的錯誤副本印 4。證據存於 ../evidence/personal-case-nine.txt。
+
 單獨跑 Java 回歸入口：
 
 ```powershell
@@ -81,6 +89,6 @@ java -cp out-checks RegressionCheck
 
 ## 完成狀態與提交
 
-程式 TODO 1–4、課後 SampleBatch、工具測試及 AI 協助報告已完成。本人草案、本人採納理由、本人 IDE 重跑與 F 同儕討論尚待學生完成；不得將 Codex 操作寫成本人實測。
+程式 TODO 1–4、課後 SampleBatch、工具測試及 AI 協助報告已完成。學生已在 AI 引導後完成草案、提問、採納理由與預測，並提供本人 IDEA SDK 及三支主要程式的執行截圖。本人已執行完整驗證器（37/37、15/15）及 9 份反例（正確 9／錯誤 4），並寫出觀察。F 本人責任作答已完成，同儕交換由本人確認，摘要標示 AI 整理；最後本人 GitHub 核對與保存尚待完成；不得將 Codex 操作寫成本人實測。
 
 .gitignore 排除 out*/、*.class、bin、.idea、*.iml、experiments、ai-check 與 Python 暫存。學期 repo 沿用原本 .git，不在日期或專案內 git init。截止與繳交平台依老師公告。

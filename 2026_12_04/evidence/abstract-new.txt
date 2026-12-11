@@ -1,6 +1,6 @@
 預測（Codex）：編譯失敗，含 Rover is abstract; cannot be instantiated
 exit=1
-C:\Users\qkall\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{844ae6db-bf56-4958-ae90-7e7d175a0e87}\Temp\java-week09-w3hz8vh_\abstract-new\CompareMissions.java:11: error: Rover is abstract; cannot be instantiated
+C:\Users\qkall\AppData\Local\Temp\java-week09-l1ffqtt3\abstract-new\CompareMissions.java:11: error: Rover is abstract; cannot be instantiated
         Rover normal = new Rover(20, 0);
                        ^
 1 error

@@ -1,18 +1,18 @@
 預測（Codex）：車可通過型別檢查，樣本盒與空盒兩處失敗。
 exit=1
-C:\Users\qkall\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{844ae6db-bf56-4958-ae90-7e7d175a0e87}\Temp\java-week09-w3hz8vh_\ai-check\SampleBatchDemo.java:6: error: incompatible types: SampleBatch cannot be converted to Rover
+C:\Users\qkall\AppData\Local\Temp\java-week09-l1ffqtt3\ai-check\SampleBatchDemo.java:6: error: incompatible types: SampleBatch cannot be converted to Rover
         SampleReport.print("混合樣本", batch);
                                    ^
-C:\Users\qkall\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{844ae6db-bf56-4958-ae90-7e7d175a0e87}\Temp\java-week09-w3hz8vh_\ai-check\SampleBatchDemo.java:7: error: incompatible types: SampleBatch cannot be converted to Rover
+C:\Users\qkall\AppData\Local\Temp\java-week09-l1ffqtt3\ai-check\SampleBatchDemo.java:7: error: incompatible types: SampleBatch cannot be converted to Rover
         SampleReport.print("零樣本", new SampleBatch(0, 0));
                                   ^
-C:\Users\qkall\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{844ae6db-bf56-4958-ae90-7e7d175a0e87}\Temp\java-week09-w3hz8vh_\ai-check\SampleBatchDemo.java:8: error: incompatible types: SampleBatch cannot be converted to Rover
+C:\Users\qkall\AppData\Local\Temp\java-week09-l1ffqtt3\ai-check\SampleBatchDemo.java:8: error: incompatible types: SampleBatch cannot be converted to Rover
         SampleReport.print("再次讀取", batch);
                                    ^
-C:\Users\qkall\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{844ae6db-bf56-4958-ae90-7e7d175a0e87}\Temp\java-week09-w3hz8vh_\ai-check\SampleReportDemo.java:15: error: incompatible types: SampleTray cannot be converted to Rover
+C:\Users\qkall\AppData\Local\Temp\java-week09-l1ffqtt3\ai-check\SampleReportDemo.java:15: error: incompatible types: SampleTray cannot be converted to Rover
         SampleReport.print("樣本盒", tray);
                                   ^
-C:\Users\qkall\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{844ae6db-bf56-4958-ae90-7e7d175a0e87}\Temp\java-week09-w3hz8vh_\ai-check\SampleReportDemo.java:16: error: incompatible types: SampleTray cannot be converted to Rover
+C:\Users\qkall\AppData\Local\Temp\java-week09-l1ffqtt3\ai-check\SampleReportDemo.java:16: error: incompatible types: SampleTray cannot be converted to Rover
         SampleReport.print("空盒", empty);
                                  ^
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output

@@ -1,6 +1,6 @@
 預測（Codex）：編譯失敗，含 attempting to assign weaker access privileges
 exit=1
-C:\Users\qkall\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{844ae6db-bf56-4958-ae90-7e7d175a0e87}\Temp\java-week09-w3hz8vh_\tray-public\SampleTray.java:16: error: getSamples() in SampleTray cannot implement getSamples() in SampleSource
+C:\Users\qkall\AppData\Local\Temp\java-week09-l1ffqtt3\tray-public\SampleTray.java:16: error: getSamples() in SampleTray cannot implement getSamples() in SampleSource
     int getSamples() {
         ^
   attempting to assign weaker access privileges; was public

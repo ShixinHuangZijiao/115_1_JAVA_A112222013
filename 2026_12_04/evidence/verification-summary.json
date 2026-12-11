@@ -3,7 +3,6 @@
   "javac": "C:\\Program Files\\Microsoft\\jdk-21.0.13.102-hotspot\\bin\\javac.EXE",
   "checks": [
     "正式六個入口；RegressionCheck 37/37、HeavyRoverTry 15/15",
-    "三個基準入口輸出逐字相同；六個沿用檔位元組相同",
     "三個 examples 入口輸出符合預期",
     "abstract-new：預期編譯失敗，診斷相符",
     "missing-yield：預期編譯失敗，診斷相符",

@@ -39,4 +39,8 @@
 
 GitHub 網頁擷取工具無法開啟該頁，因此遠端保存已由 Git 推送結果、ls-remote 及從 GitHub 全新 clone 證實；**人工網頁目視核對仍待學生完成**。可開啟 [第九週目錄](https://github.com/ShixinHuangZijiao/115_1_JAVA_A112222013/tree/main/2026_12_04) 檢查 src、LAB_REPORT、AI_USAGE。
 
-本次 Git 與編譯操作屬 Codex 工具實際執行；學生自己的 IDE、採納理由、學習草案與 F 同儕討論見 PERSONAL_REVIEW，未虛構為已完成。
+前述推送與全新 clone 驗證由 Codex 執行；之後學生已親自確認 SDK、執行三個入口、完整驗證器與 9 份案例，並完成草案及責任作答，證據見 PERSONAL_REVIEW。F 同儕交換由學生在聊天確認，學習摘要由 AI 整理，未補寫虛構對話。
+
+## 後續本人學習紀錄的保存狀態
+
+上述本人答案、IDE 截圖、完整驗證及 9 份案例已補進本機檔案；最後一次已確認遠端的提交仍為 697a733。新補的學習紀錄尚待 GitHub Desktop 檢查、commit、push 與遠端核對，不能把先前程式的推送成功當成這些新紀錄也已上傳。
