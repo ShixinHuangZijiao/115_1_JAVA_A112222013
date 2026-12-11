@@ -1,0 +1,29 @@
+錯誤副本實際輸出：
+混合樣本 樣本數=8
+零樣本 樣本數=0
+再次讀取 樣本數=8
+
+驗證器 exit=1（正確攔截）
+PASS normal-final: 6/5/3
+PASS normal-steps: 3
+PASS normal-outcome: 任務成功
+PASS normal-counts: [0, 2, 1, 0]
+PASS heavy-final: 8/6/2
+PASS heavy-steps: 2
+PASS heavy-outcome: 任務成功
+PASS heavy-counts: [0, 2, 0, 0]
+PASS report-heavy: 重型探測車 樣本數=6
+
+PASS report-tray: 樣本盒 樣本數=4
+
+PASS report-empty: 空盒 樣本數=0
+
+PASS report-counterexample: 自選盒 樣本數=11
+
+PASS report-does-not-change-rover: 8/6/2
+PASS report-interface-source: 計次來源 樣本數=9
+
+PASS report-reads-once: 1
+Exception in thread "main" java.lang.AssertionError: batch-sum: expected=21, actual=8
+	at RegressionCheck.equal(RegressionCheck.java:13)
+	at RegressionCheck.main(RegressionCheck.java:71)

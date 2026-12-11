@@ -1,0 +1,23 @@
+{
+  "java": "C:\\Program Files\\Microsoft\\jdk-21.0.13.102-hotspot\\bin\\java.EXE",
+  "javac": "C:\\Program Files\\Microsoft\\jdk-21.0.13.102-hotspot\\bin\\javac.EXE",
+  "checks": [
+    "正式六個入口；RegressionCheck 37/37、HeavyRoverTry 15/15",
+    "三個基準入口輸出逐字相同；六個沿用檔位元組相同",
+    "三個 examples 入口輸出符合預期",
+    "abstract-new：預期編譯失敗，診斷相符",
+    "missing-yield：預期編譯失敗，診斷相符",
+    "tray-public：預期編譯失敗，診斷相符",
+    "example-abstract：預期編譯失敗，診斷相符",
+    "example-interface-method：預期編譯失敗，診斷相符",
+    "example-without-implements：預期編譯失敗，診斷相符",
+    "教師模擬 AI：兩個盒子型別錯誤；最小修正後同三案例通過",
+    "真實 Codex 建議：保留介面參數；副本三案例通過",
+    "omit-first：錯誤能編譯，但被實際案例與斷言抓到",
+    "omit-second：錯誤能編譯，但被實際案例與斷言抓到",
+    "hardcoded-tray：錯誤能編譯，但被實際案例與斷言抓到"
+  ],
+  "status": "PASS",
+  "regression_assertions": 37,
+  "heavy_rover_checks": 15
+}

@@ -1,0 +1,6 @@
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Microsoft-16059585 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Microsoft-16059585 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+javac 21.0.13.1
+java=C:\Program Files\Microsoft\jdk-21.0.13.102-hotspot\bin\java.EXE
+javac=C:\Program Files\Microsoft\jdk-21.0.13.102-hotspot\bin\javac.EXE

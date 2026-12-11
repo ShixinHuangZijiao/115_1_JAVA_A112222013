@@ -1,0 +1,7 @@
+預測（Codex）：編譯失敗，含 cannot be converted to Weighable
+exit=1
+C:\Users\qkall\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{844ae6db-bf56-4958-ae90-7e7d175a0e87}\Temp\java-week09-w3hz8vh_\example-without-implements\ScaleDemo.java:27: error: incompatible types: NormalParcel cannot be converted to Weighable
+        weigh("包裹", new NormalParcel("書籍", 3));
+                    ^
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+1 error

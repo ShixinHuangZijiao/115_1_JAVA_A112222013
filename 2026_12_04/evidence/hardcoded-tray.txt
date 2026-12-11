@@ -1,0 +1,24 @@
+錯誤副本實際輸出：
+重型探測車 樣本數=6
+樣本盒 樣本數=4
+空盒 樣本數=4
+自選盒 樣本數=4
+
+驗證器 exit=1（正確攔截）
+PASS normal-final: 6/5/3
+PASS normal-steps: 3
+PASS normal-outcome: 任務成功
+PASS normal-counts: [0, 2, 1, 0]
+PASS heavy-final: 8/6/2
+PASS heavy-steps: 2
+PASS heavy-outcome: 任務成功
+PASS heavy-counts: [0, 2, 0, 0]
+PASS report-heavy: 重型探測車 樣本數=6
+
+PASS report-tray: 樣本盒 樣本數=4
+
+Exception in thread "main" java.lang.AssertionError: report-empty: expected=空盒 樣本數=0
+, actual=空盒 樣本數=4
+
+	at RegressionCheck.equal(RegressionCheck.java:13)
+	at RegressionCheck.main(RegressionCheck.java:54)

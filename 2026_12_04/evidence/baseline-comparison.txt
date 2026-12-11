@@ -1,0 +1,2 @@
+MissionLog、CompareMissions、HeavyRoverTry：起始與完成版輸出逐字相同。
+六個沿用檔與老師 starter 位元組相同。

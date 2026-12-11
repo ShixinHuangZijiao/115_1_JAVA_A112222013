@@ -1,0 +1,44 @@
+PASS normal-final: 6/5/3
+PASS normal-steps: 3
+PASS normal-outcome: 任務成功
+PASS normal-counts: [0, 2, 1, 0]
+PASS heavy-final: 8/6/2
+PASS heavy-steps: 2
+PASS heavy-outcome: 任務成功
+PASS heavy-counts: [0, 2, 0, 0]
+PASS report-heavy: 重型探測車 樣本數=6
+
+PASS report-tray: 樣本盒 樣本數=4
+
+PASS report-empty: 空盒 樣本數=0
+
+PASS report-counterexample: 自選盒 樣本數=11
+
+PASS report-does-not-change-rover: 8/6/2
+PASS report-interface-source: 計次來源 樣本數=9
+
+PASS report-reads-once: 1
+PASS batch-sum: 21
+PASS batch-report: 混合樣本 樣本數=21
+
+PASS batch-reread: 21
+PASS batch-zero: 0
+PASS batch-first-zero: 13
+PASS batch-second-zero: 8
+PASS batch-upper-bound: 200
+PASS batch-independent-instance: 13
+PASS batch-original-still-same: 21
+PASS low-explore-rejected: 能源不足
+PASS low-state-unchanged: 5/0/0
+PASS success-before-exhaustion: 任務成功
+PASS exact-final: 0/5/1
+PASS stops-without-reading-next: 1
+PASS cannot-charge-after-stop: 任務已停止
+PASS stopped-state-unchanged: 0/5/1
+PASS dispatch-command-four: 6/6/2
+PASS drill-count: 1
+PASS drill-stops-at-two: 2
+PASS normal-command-four-invalid: 無效指令
+PASS invalid-state-unchanged: 20/0/0
+PASS history-is-snapshot: 14
+ALL PASSED: 37
